@@ -10,5 +10,5 @@ I myself am not going to make issues for the items here, since I don't need them
     + Such normalization won't need to be done on a single string buffer or slice. `url` crate or something like that would be an option.
 * [RFC 6874](https://datatracker.ietf.org/doc/html/rfc6874) support
     + RFC 6874 extends `IP-literal` rule defined at RFC 3984.
-    + IPv6 addresses with Zone ID (such as `[2001:db8::7%25eth0]`) become accepted.
+    + IPv6 addresses with Zone ID (such as `[2001:db8::7%25eth0]`) become accepted as `host`.
         - Note that `%25` is percent-encoded percent (`%`) character.
