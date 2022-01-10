@@ -1,7 +1,7 @@
 TODO (or not TODO) list.
 
 Items listed here can be implemented / integrated to `iri-string` crate, but the author doesn't decided whether to implement or not.
-If you want the features listed here, feel free to open an issue.
+If you want the features listed here, feel free to open an issue or [discussions](https://github.com/lo48576/iri-string/discussions).
 
 I myself am not going to make issues for the items here, since I don't need them and the issue created without anyone who needs the feature will be stale for long time. I don't want to create such long-term noise actively.
 
