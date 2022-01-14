@@ -3,7 +3,7 @@ TODO (or not TODO) list.
 Items listed here can be implemented / integrated to `iri-string` crate, but the author doesn't decided whether to implement or not.
 If you want the features listed here, feel free to open an issue or [discussions](https://github.com/lo48576/iri-string/discussions).
 
-I myself am not going to make issues for the items here, since I don't need them and the issue created without anyone who needs the feature will be stale for long time. I don't want to create such long-term noise actively.
+I myself am not going to make issues for the items here, since I don't need them or I don't have concrete idea, and the issue created without anyone who needs the feature will be stale for long time. I don't want to create such long-term noise actively.
 
 * Protocol-aware normalization
     + Maybe HTTP/HTTPS can be used in many place?
@@ -19,3 +19,6 @@ I myself am not going to make issues for the items here, since I don't need them
 * [RFC 6570](https://datatracker.ietf.org/doc/html/rfc6570) support
     + RFC 6570 adds templating feature for constructing IRI.
     + Maybe this should be done by separate crate?
+* Proc macros to create URI/IRI strings
+    + String literals can be validated at compile time.
+    + It would be problematic if the versions mismatch between macro and the crate, or the crate was renamed (e.g. imported by the name different from `iri_string`).
