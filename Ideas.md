@@ -5,6 +5,11 @@ If you want the features listed here, feel free to open an issue or [discussions
 
 I myself am not going to make issues for the items here, since I don't need them or I don't have concrete idea, and the issue created without anyone who needs the feature will be stale for long time. I don't want to create such long-term noise actively.
 
+* URI-to-IRI mapping (with percent-decoding)
+    + [RFC 3987, section 3.2](https://datatracker.ietf.org/doc/html/rfc3987#section-3.2)
+    + This conversion actively decode percent-encoded characters (if possible), so users who'd like to use and/or print non-ASCII characters aggressively may wish for this.
+    + However, usually this won't be necessary if the program is handling non-user-facing data or the program attempt to stay in the safe ASCII string world.
+        - Bidi, EAW, emojis, etc... Handling full-featured Unicode string properly is quite hard!
 * Protocol-aware normalization
     + Maybe HTTP/HTTPS can be used in many place?
     + Such normalization won't need to be done on a single string buffer or slice. `url` crate or something like that would be an option.
