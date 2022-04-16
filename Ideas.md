@@ -21,6 +21,7 @@ I myself am not going to make issues for the items here, since I don't need them
     + Should `fe80::a%en1` should be allowed?
         - > It is desirable for all browsers to recognise a ZoneID preceded by a percent-encoded "%".  In the spirit of "be liberal with what you accept", we also suggest that URI parsers accept bare "%" signs when possible (i.e., a "%" not followed by two valid and meaningful hexadecimal characters).  This would make it possible for a user to copy and paste a string such as "fe80::a%en1" from the output of a "ping" command and have it work.
         - Implementing conversion such as `RiString::<Rfc6874IriSpec>::from_nondecoded(s: &str)` would be enough?
+    + See also: <https://github.com/yescallop/fluent-uri-rs/issues/1>.
 * [RFC 6570](https://datatracker.ietf.org/doc/html/rfc6570) support
     + RFC 6570 adds templating feature for constructing IRI.
     + Maybe this should be done by separate crate?
