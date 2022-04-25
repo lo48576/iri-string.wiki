@@ -29,6 +29,8 @@ I myself am not going to make issues for the items here, since I don't need them
 * Proc macros to create URI/IRI strings
     + String literals can be validated at compile time.
     + It would be problematic if the versions mismatch between macro and the crate, or the crate was renamed (e.g. imported by the name different from `iri_string`).
+    + I implemented PoC of the proc macro that does not suffer from version mismatch. It is actually possible, but the code will be dirty and rustc also have a problem for submodule path resolution around `#[path = ..]`.
+        - <https://mastodon.cardina1.red/@loliconductor/107946177557281273> (in Japanese)
 * Enable `FixedBaseResolver` to have not only a borrowed IRI, but also an owned IRI.
     + Owned `FixedBaseResolver` with `'static` lifetime maybe useful in some situations.
     + However, I'm not sure how such feature should be provided. Using `Cow<'_, _>` makes the resolver type bigger, but having separete resolver type is also not happy.
