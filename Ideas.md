@@ -10,6 +10,7 @@ I myself am not going to make issues for the items here, since I don't need them
     + This conversion actively decode percent-encoded characters (if possible), so users who'd like to use and/or print non-ASCII characters aggressively may wish for this.
     + However, usually this won't be necessary if the program is handling non-user-facing data or the program attempt to stay in the safe ASCII string world.
         - Bidi, EAW, emojis, etc... Handling full-featured Unicode string properly is quite hard!
+    + RFC 3987 IRI normalization actively decodes unreserved characters, so this might be enough?
 * Protocol-aware normalization
     + Maybe HTTP/HTTPS can be used in many place?
     + Such normalization won't need to be done on a single string buffer or slice. `url` crate or something like that would be an option.
