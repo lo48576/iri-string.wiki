@@ -23,10 +23,6 @@ I myself am not going to make issues for the items here, since I don't need them
         - > It is desirable for all browsers to recognise a ZoneID preceded by a percent-encoded "%".  In the spirit of "be liberal with what you accept", we also suggest that URI parsers accept bare "%" signs when possible (i.e., a "%" not followed by two valid and meaningful hexadecimal characters).  This would make it possible for a user to copy and paste a string such as "fe80::a%en1" from the output of a "ping" command and have it work.
         - Implementing conversion such as `RiString::<Rfc6874IriSpec>::from_nondecoded(s: &str)` would be enough?
     + See also: <https://github.com/yescallop/fluent-uri-rs/issues/1>.
-* [RFC 6570](https://datatracker.ietf.org/doc/html/rfc6570) support
-    + RFC 6570 adds templating feature for constructing IRI.
-    + ~~Maybe this should be done by separate crate?~~
-    + This feature might be better being provided by `iri-string` crate... Many stuff can be shared: validation, string types, allowed characters for components, etc.
 * Proc macros to create URI/IRI strings
     + String literals can be validated at compile time.
     + It would be problematic if the versions mismatch between macro and the crate, or the crate was renamed (e.g. imported by the name different from `iri_string`).
